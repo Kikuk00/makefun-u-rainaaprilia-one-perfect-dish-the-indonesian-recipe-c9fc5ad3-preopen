@@ -1,12 +1,12 @@
-# One Perfect Dish: The Indonesian Recipe Bounty
+# One Perfect Dish: Nasi Goreng Kampung
 
 [![make.fun · u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 [![rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Kikuk00/makefun-u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 [![reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Kikuk00/makefun-u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
+Entry for the [One Perfect Dish: The Indonesian Recipe Bounty](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3) — one concrete Indonesian recipe, written to be cooked from, not just read.
 
-
-Entry for the [One Perfect Dish: The Indonesian Recipe Bounty](https://make.fun/c/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3). `main.py` (Python 3.13, standard library only) writes one concrete Indonesian recipe to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+`main.py` (Python 3.13, standard library only) writes the recipe to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` (falling back to `/output`, then `./output`), asserting the gate as it goes: 1–1000 characters of UTF-8 text.
 
 ## The recipe
 
@@ -18,11 +18,25 @@ INGREDIENTS: 2 cups cold day-old jasmine rice; 2 eggs; 2 shallots, sliced; 3 gar
 STEPS: 1) Heat 1 tbsp oil in a wok on high; fry the eggs 1 min until the edges crisp, set aside. 2) Add the rest of the oil; fry shallot, garlic, chilli and terasi 1 min until fragrant. 3) Add the rice; toss on high heat 3 min, pressing it against the wok for a little char. 4) Stir in kecap manis, soy sauce and salt; fry 2 min until glossy and smoky brown. 5) Plate up, crown with the eggs, scatter spring onion, cucumber and tomato. Serve hot, yolk runny over the rice.
 ```
 
-997 characters, within the 1–1000 gate.
+Entry text: **997 characters** (gate: 1–1000), plus a trailing newline in the file.
 
 ## Run
 
 ```sh
+python3 main.py
+```
+
+With a custom output directory:
+
+```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
+```
+
+Verify the output yourself:
+
+```sh
+python3 -c "import hashlib; t=open('entry.txt', encoding='utf-8').read().rstrip('\n'); print(len(t)); print(hashlib.sha256(t.encode()).hexdigest())"
+# 997
+# ad4c7c9e13527eb657934da55415d389f219479633f0494498989775f44eb3d9
 ```
