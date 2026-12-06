@@ -11,14 +11,14 @@ Entry for the [One Perfect Dish: The Indonesian Recipe Bounty](https://make.fun/
 ## The recipe
 
 ```
-NASI GORENG KAMPUNG — serves 2. Smoky, garlicky wok-fried rice, the grains crackling in hot oil as kecap manis caramelises at the edges, crowned with a crisp-edged fried egg — Jakarta street food, one pan, ten minutes.
+NASI GORENG KAMPUNG — serves 2. Java village fried rice: day-old rice tossed in a ripping-hot wok with a punchy shallot-garlic-chilli paste, smoky kecap manis, and a fried egg with shattering edges and a runny yolk. Ten minutes, one wok.
 
-INGREDIENTS: 2 cups cold day-old jasmine rice; 2 eggs; 2 shallots, sliced; 3 garlic cloves, minced; 2 red chillies, sliced; 1 tsp toasted shrimp paste (terasi); 1 tbsp kecap manis; 1 tbsp soy sauce; 2 tbsp oil; 1 spring onion, chopped; salt; cucumber and tomato to serve.
+INGREDIENTS: 2 cups cold day-old jasmine rice; 2 eggs; 2 shallots, sliced; 3 garlic cloves, crushed; 2 red chillies, sliced; 1 tsp terasi (toasted shrimp paste); 1 tbsp kecap manis; 1 tbsp soy sauce; 2 tbsp oil; 1 spring onion, chopped; a pinch of salt; cucumber and tomato, to serve.
 
-STEPS: 1) Heat oil in a wok over high heat; fry both eggs 1 min until the edges crisp, set aside. 2) Fry shallot, garlic, chilli and terasi 1 min until fragrant. 3) Add rice; toss on high heat 3 min, pressing it against the wok for a little char. 4) Stir in kecap manis, soy sauce and a pinch of salt; fry 2 min until smoky and evenly brown. 5) Top with the fried eggs, spring onion, cucumber and tomato. Serve hot, yolk runny over the rice, with extra chilli if you like it fiery.
+STEPS: 1) Heat 1 tbsp oil in a wok on high; fry the eggs 1 min until the edges crisp, set aside. 2) Add the rest of the oil; fry shallot, garlic, chilli and terasi 1 min until fragrant. 3) Add the rice; toss on high heat 3 min, pressing it against the wok for a little char. 4) Stir in kecap manis, soy sauce and salt; fry 2 min until glossy and smoky brown. 5) Plate up, crown with the eggs, scatter spring onion, cucumber and tomato. Serve hot, yolk runny over the rice.
 ```
 
-974 characters, within the 1–1000 gate.
+997 characters, within the 1–1000 gate.
 
 ## Run
 
